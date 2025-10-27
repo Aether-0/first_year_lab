@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backgrounds & Colors</title>
+    <style>
+        .bg-image {
+            background-image: url('https://via.placeholder.com/400x200');
+            background-size: cover;
+            height: 200px;
+        }
+        .gradient {
+            background: linear-gradient(to right, #ff7e5f, #feb47b);
+            height: 100px;
+        }
+        .hex { background-color: #3498db; color: white; padding: 10px; }
+        .rgb { background-color: rgb(50, 205, 50); color: white; padding: 10px; }
+        .hsl { background-color: hsl(120, 100%, 50%); color: white; padding: 10px; }
+    </style>
+</head>
+<body>
+    <div class="bg-image"></div>
+    <div class="gradient"></div>
+    <div class="hex">Hex Color</div>
+    <div class="rgb">RGB Color</div>
+    <div class="hsl">HSL Color</div>
+</body>
+</html>

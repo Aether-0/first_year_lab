@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Selectors</title>
+    <style>
+        /* Grouping selectors */
+        h1, p { color: blue; }
+        
+        /* Pseudo-class */
+        a:link { color: green; }
+        a:visited { color: purple; }
+        a:hover { color: red; text-decoration: none; }
+        
+        .box1 { z-index: 1; position: absolute; background: blue; }
+        .box2 { z-index: 2; position: absolute; background: red; top: 10px; left: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Heading</h1>
+    <p>Paragraph</p>
+    
+    <a href="#">Hover over me</a>
+    
+    <div class="box1">Box 1 (z-index 1)</div>
+    <div class="box2">Box 2 (z-index 2)</div>
+</body>
+</html>

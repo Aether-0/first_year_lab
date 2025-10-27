@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning</title>
+    <style>
+        .static { position: static; background: lightblue; }
+        .relative { position: relative; top: 10px; left: 20px; background: lightgreen; }
+        .absolute { position: absolute; top: 50px; right: 0; background: pink; }
+        .fixed { position: fixed; bottom: 10px; right: 10px; background: orange; }
+        .sticky { position: sticky; top: 0; background: yellow; }
+        
+        .container { display: flex; }
+        .float-left { float: left; background: cyan; margin: 10px; }
+        .float-right { float: right; background: magenta; margin: 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="float-left">Float Left</div>
+        <div class="float-right">Float Right</div>
+        <p>Flexbox container with floats inside.</p>
+    </div>
+    
+    <div class="static">Static Position</div>
+    <div class="relative">Relative Position</div>
+    <div class="absolute">Absolute Position</div>
+    <div class="sticky">Sticky Position (scroll to see)</div>
+    <div class="fixed">Fixed Position</div>
+</body>
+</html>

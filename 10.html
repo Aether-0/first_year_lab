@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lists & Tables Styling</title>
+    <style>
+        ul { list-style-type: square; }
+        ol { list-style-type: upper-roman; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        tr:nth-child(even) { background-color: #f2f2f2; }
+        th { background-color: #4CAF50; color: white; }
+    </style>
+</head>
+<body>
+    <ul>
+        <li>Unordered List Item 1</li>
+        <li>Unordered List Item 2</li>
+    </ul>
+    
+    <ol>
+        <li>Ordered List Item 1</li>
+        <li>Ordered List Item 2</li>
+    </ol>
+    
+    <table>
+        <tr><th>Name</th><th>Age</th></tr>
+        <tr><td>John</td><td>30</td></tr>
+        <tr><td>Jane</td><td>25</td></tr>
+    </table>
+</body>
+</html>
